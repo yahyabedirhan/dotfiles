@@ -8,10 +8,6 @@ version = 1
 session-host = "herdr"
 # Pre-warmed worktrees, leased and returned, instead of `git worktree add` by hand.
 worktree-tool = "treehouse"
-# The public skills repo.
-skills-repo = "yahyabedirhan/skills"
-# Where that repo is cloned on this machine.
-path-to-skills-repo = "~/Developer/yahyabedirhan/skills"
 # Where a session saves a handoff, as `<date>-<topic>.md`, outside every repo so it is never committed.
 handoff-folder = "~/.agents/.handoff"
 
@@ -74,12 +70,4 @@ text = """
 - Drive and check web pages with Playwright by default: its MCP server, or a project's own `playwright` package in a script.
   Use Claude in Chrome only when Playwright isn't enough, such as a page that needs my own sign-in or my real Chrome, and say why.
 - Ask before using SSH. Each machine's agent manages its own Herdr server locally.
-"""
-
-[[topic]]
-id = "research"
-section = "workflow"
-title = "Research"
-text = """
-- Clone open-source projects into `~/Developer/open-source/` without asking. Cite the repository and commit in public files.
 """

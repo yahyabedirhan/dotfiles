@@ -1,9 +1,6 @@
 {
   "skills": [
     {
-      "source": "yahyabedirhan/skills"
-    },
-    {
       "source": "herdrdev/herdr",
       "skills": [
         "herdr"

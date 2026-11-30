@@ -10,6 +10,8 @@ Read [VISION.md](VISION.md), [GLOSSARY.md](GLOSSARY.md) and [DESIGN.md](DESIGN.m
   Write `$HOME`, `<user>`, `<vps-ip>`.
   The gitleaks pre-commit hook blocks the rest.
 - Link only to files in this repository and to public sources.
+- Leave a value that belongs to one person, such as a repo they own or a folder path on their machine, to their private setup source.
+  This repo can use the role, such as `skills-repo`, and never its value.
 
 ## Layout
 

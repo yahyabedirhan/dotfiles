@@ -1,0 +1,10 @@
+.DS_Store
+.claude/settings.local.json
+
+# terms that must never appear in this repository, kept on each machine only
+.gitleaks.local.toml
+
+# agent scratch space, worktrees and handoffs
+.scratch/
+.claude/worktrees/
+.handoff/

@@ -1,7 +1,7 @@
 version = 1
 
 # The mechanical parts of the global-level instructions.
-# The machine setup copies each section below into the shared global instructions file, before the parts a private setup source adds.
+# The machine setup copies each topic below into the shared global instructions file.
 
 [roles]
 # Agent sessions run in herdr so a pane can outlive the terminal that started it.

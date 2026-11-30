@@ -21,7 +21,7 @@ The workflow that makes one machine ready for agents: every harness gets the glo
 _Avoid_: setup (alone, as the one doing the work)
 
 **Setup source**:
-A repo's `setup/` folder, which the machine setup reads: this repo's first, then a private one's.
+A repo's `setup/` folder, which the machine setup reads.
 
 **Pointer**:
 The file `~/.config/agents/source.md` on each machine, which names each setup source and its clone.

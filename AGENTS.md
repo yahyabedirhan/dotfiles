@@ -12,10 +12,12 @@ Read [VISION.md](VISION.md), [GLOSSARY.md](GLOSSARY.md) and [DESIGN.md](DESIGN.m
 - Link only to files in this repository and to public sources.
 - Leave out a value that belongs to one person, such as a repo they own or a folder path on their machine.
   This repo can name a role and never its value.
+- Define the workstation as a kind of source, and never name a specific workstation repo.
 
 ## Layout
 
-Put each file where [DESIGN.md](DESIGN.md) says, in the shape it gives.
+Put each file where [DESIGN.md](DESIGN.md) says, in the shape [templates/dotfiles.md](templates/dotfiles.md) gives.
+A change to the shape of the repo changes [templates/dotfiles.md](templates/dotfiles.md) first, then the repo.
 
 ## Communication Style
 

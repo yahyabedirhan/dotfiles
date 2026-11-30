@@ -28,13 +28,19 @@ dotfiles/
 ├── DESIGN.md         # this file
 ├── LICENSE
 ├── scripts/          # repository maintenance: install-hooks.sh
-└── tools/
+├── tools/
+│   ├── index.md
+│   └── <tool>/       # diagram-design, exa, gh, ghostty, herdr, kokoro,
+│                     # playwright, remotion, treehouse
+├── frameworks/
+│   ├── index.md
+│   └── <framework>/  # astro
+└── platforms/
     ├── index.md
-    └── <tool>/       # diagram-design, exa, gh, ghostty, herdr, kokoro,
-                      # playwright, remotion, treehouse
+    └── <platform>/   # cloudflare
 ```
 
-Each later folder gets its own shape here before its first file: `setup/`, `harnesses/`, `frameworks/` and `platforms/`.
+Each later folder gets its own shape here before its first file: `setup/` and `harnesses/`.
 
 ### Tool folder
 
@@ -46,3 +52,25 @@ tools/<tool>/
 ├── config/           # config copies, named like the real file
 └── scripts/          # its executables
 ```
+
+### Framework folder
+
+```text
+frameworks/<framework>/
+├── index.md          # what it is in one line, its pages and its official docs
+└── usage.md          # how to set up a project with it, the patterns and the pitfalls
+```
+
+### Platform folder
+
+```text
+platforms/<platform>/
+├── index.md          # what it is in one line, its pages and its official docs
+├── new-machine.md    # the CLIs and the sign-in, and the steps only the account owner does
+├── usage.md          # how a project is configured and deployed, what agents can do and what needs the account owner
+├── config/           # config copies, named like the real file
+└── scripts/          # its executables
+```
+
+A framework folder links to the platform folder where its builds run, and the platform folder links back.
+Framework and platform pages stay project-agnostic: what one project does lives in that project's repository.

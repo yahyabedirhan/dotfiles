@@ -14,7 +14,7 @@ It is the single source for that setup, and it is public so that any machine can
 - **Setup sources.** What the machine setup reads: instructions, permissions, installs and each harness's files.
 - **Tools.** How each tool is installed, configured and driven, with a copy of its config.
 - **Harnesses.** Each coding agent's config, instructions and plugins, per environment.
-- **Frameworks and platforms.** How a project uses each one.
+- **Frameworks and platforms.** How a project is set up with each framework, and configured and deployed on each platform.
 - **Glossary.** Each term defined once, by what it names.
 
 ## Test for a new line

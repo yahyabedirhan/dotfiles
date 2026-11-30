@@ -9,6 +9,8 @@ The mechanics of one agent setup: the tools, the coding-agent harnesses and the 
 - [DESIGN.md](DESIGN.md) - where things are and the shape of each folder
 - [AGENTS.md](AGENTS.md) - rules for agents that maintain this repository; `CLAUDE.md` points to it
 - [tools/](tools/index.md) - one folder per tool: how it is driven, and a copy of its config
+- [frameworks/](frameworks/index.md) - one folder per framework: how a project is set up with it
+- [platforms/](platforms/index.md) - one folder per platform: how a project is configured and deployed there
 - [scripts/](scripts/index.md) - repository maintenance
 
 ## Use

@@ -20,6 +20,12 @@ _Avoid_: session (for the Herdr server)
 The workflow that makes one machine ready for agents: every harness gets the global-level instructions, the guardrails, the sandbox, the plugins and the skills that the setup sources ask for, then the result is checked.
 _Avoid_: setup (alone, as the one doing the work)
 
+**Setup source**:
+A repo's `setup/` folder, which the machine setup reads: this repo's first, then a private one's.
+
+**Pointer**:
+The file `~/.config/agents/source.md` on each machine, which names each setup source and its clone.
+
 **Guardrail**:
 A permission or hook that enforces what can't happen, whatever an agent thinks.
 _Avoid_: rule (for something only written as an instruction)

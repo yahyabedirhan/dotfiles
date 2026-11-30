@@ -32,6 +32,10 @@ dotfiles/
 ├── DESIGN.md         # where things are and how they work together
 ├── LICENSE
 ├── scripts/          # repo maintenance: install-hooks.sh
+├── setup/            # the setup sources the machine setup reads, before any private one
+│   ├── index.md
+│   ├── instructions.md   # the mechanical parts of the global-level instructions
+│   └── installs.json     # the public skills, plugins and commands every machine gets
 ├── tools/
 │   ├── index.md
 │   └── <tool>/       # one folder per tool that is not a harness
@@ -43,7 +47,13 @@ dotfiles/
     └── <platform>/   # one folder per platform
 ```
 
-Each later folder gets its own shape here before its first file: `setup/` and `harnesses/`.
+Each later folder gets its own shape here before its first file, such as `harnesses/`.
+
+### Setup sources
+
+`setup/` holds the files the machine setup reads, in the format of the skill that reads them.
+The machine setup reads this repo's `setup/` first, then a private setup source's, and merges them: the sections of `instructions.md` in that order, the entries of `installs.json` together.
+Each file here holds only lines that pass [VISION.md](VISION.md) > 'Test for a new line'.
 
 ### Tool folder
 

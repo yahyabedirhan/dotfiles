@@ -12,6 +12,7 @@ The mechanics of one agent setup: the tools, the coding-agent harnesses and the 
 - [frameworks/](frameworks/index.md) - one folder per framework: how a project is set up with it
 - [platforms/](platforms/index.md) - one folder per platform: how a project is configured and deployed there
 - [setup/](setup/index.md) - the setup sources the machine setup reads
+- [templates/](templates/index.md) - the design of each kind of source: dotfiles and workstation
 - [scripts/](scripts/index.md) - repository maintenance
 
 ## Use

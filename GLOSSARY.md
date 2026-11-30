@@ -20,11 +20,28 @@ _Avoid_: session (for the Herdr server)
 The workflow that makes one machine ready for agents: every harness gets the global-level instructions, the guardrails, the sandbox, the plugins and the skills that the setup sources ask for, then the result is checked.
 _Avoid_: setup (alone, as the one doing the work)
 
-**Setup source**:
-A repo's `setup/` folder, which the machine setup reads.
+**Dotfiles**:
+The public source for the mechanics of an agent setup, read by every account.
+Its design is [templates/dotfiles.md](templates/dotfiles.md).
 
-**Pointer**:
-The file `~/.config/agents/source.md` on each machine, which names each setup source and its clone.
+**Workstation**:
+A private source for everything personal to one account.
+Each account has its own, and its design is [templates/workstation.md](templates/workstation.md).
+
+**Template**:
+The design document of one kind of source, in `templates/`.
+An agent follows it to start a source of that kind.
+
+**Setup source**:
+Anything the machine setup reads to set up a machine, such as a repo.
+A source in the default pattern has a `setup/` folder, and the machine setup reads only that folder and the files it points to.
+
+**Source list**:
+The file `~/.config/agents/sources.toml` on each machine, which lists its setup sources in the order the machine setup reads them, each with its repository, its clone and an optional instruction on how to use it.
+
+**Default pattern**:
+The files in a source's `setup/` folder, in the format the machine setup reads directly.
+Content in another shape is read by the agent running the machine setup.
 
 **Guardrail**:
 A permission or hook that enforces what can't happen, whatever an agent thinks.

@@ -14,75 +14,19 @@ What belongs here is in [VISION.md](VISION.md).
 5. **Config copies are named like the real file.** They sit in a `config/` folder.
    A partial copy says it holds only the keys the machine setup writes.
 6. **Same kind, same shape.** Every tool, framework and platform folder follows one shape.
-7. **The pattern is the guide.** A new file copies the shape of its siblings and the shapes below.
+7. **The pattern is the guide.** A new file copies the shape of its siblings and the shapes in [templates/dotfiles.md](templates/dotfiles.md).
    No recipe list exists.
-   When no shape fits, the change is a design change: update this file first.
+   When no shape fits, the change is a design change: update the template first.
 8. **One vocabulary.** Every term is defined once, in the glossary, before a page uses it.
 9. **Each page stands alone.** A page links only to files in this repository and to public sources.
 
 ## Layout
 
-```text
-dotfiles/
-├── README.md         # what this repo is, for a person
-├── VISION.md         # what this repo is for and what belongs in it
-├── AGENTS.md         # rules for agents working in this repo
-├── CLAUDE.md         # link to AGENTS.md
-├── GLOSSARY.md       # every shared word
-├── DESIGN.md         # where things are and how they work together
-├── LICENSE
-├── scripts/          # repo maintenance: install-hooks.sh
-├── setup/            # what the machine setup reads from this repo
-│   ├── index.md
-│   ├── instructions.toml # the mechanical parts of the global-level instructions
-│   └── installs.json     # the public skills, plugins and commands every machine gets
-├── tools/
-│   ├── index.md
-│   └── <tool>/       # one folder per tool that is not a harness
-├── frameworks/
-│   ├── index.md
-│   └── <framework>/  # one folder per framework
-└── platforms/
-    ├── index.md
-    └── <platform>/   # one folder per platform
-```
+This repo follows [templates/dotfiles.md](templates/dotfiles.md) > 'Layout', and each folder has the shape that template gives.
+It adds these entries:
 
-Each later folder gets its own shape here before its first file, such as `harnesses/`.
+- **Tools:** the folders [tools/index.md](tools/index.md) lists.
+- **Frameworks:** the folders [frameworks/index.md](frameworks/index.md) lists.
+- **Platforms:** the folders [platforms/index.md](platforms/index.md) lists.
 
-### Setup sources
-
-`setup/` holds the files the machine setup reads, in the format of the skill that reads them.
-Each file here holds only lines that pass [VISION.md](VISION.md) > 'Test for a new line'.
-
-### Tool folder
-
-```text
-tools/<tool>/
-├── index.md          # what it is in one line, and its pages
-├── new-machine.md    # the steps on a new machine (when it installs)
-├── usage.md          # how it is used day to day
-├── config/           # config copies, named like the real file
-└── scripts/          # its executables
-```
-
-### Platform folder
-
-```text
-platforms/<platform>/
-├── index.md          # what it is in one line, and its pages
-├── new-machine.md    # the CLIs and sign-in, or how a server was built; the steps only the account owner does
-├── usage.md          # how a project is configured and deployed, what agents can do and what needs the account owner
-├── config/           # config copies, named like the real file
-└── scripts/          # its executables
-```
-
-### Framework folder
-
-```text
-frameworks/<framework>/
-├── index.md          # what it is in one line, and its pages
-└── usage.md          # how to set up a project with it, the patterns, and the traps
-```
-
-A framework folder links to the platform folder where its builds run, and the platform folder links back.
-Platform and framework pages stay project-agnostic: what one project does lives in that project's repository.
+Each later folder, such as `harnesses/`, gets its shape in the template before its first file.

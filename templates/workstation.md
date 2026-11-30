@@ -8,7 +8,7 @@ Each account starts its own workstation from it.
 A workstation repo is the private source for everything personal to one account.
 It holds the owner's preferences, conventions, permissions, accounts and machines.
 It can also hold anything else the owner wants, such as notes or a journal.
-The machine setup reads only its `setup/` folder, after the dotfiles.
+The machine setup reads only its `setup/` folder and the files `setup/` points to, after the dotfiles.
 One account's workstation never needs another account's workstation.
 
 ## Layout
@@ -107,7 +107,7 @@ text = """
 
 - Anything personal belongs here, and nothing here is copied into the dotfiles.
 - A topic `id` or a role lives in one source only.
-- The machine setup reads only `setup/` and the files it points to; every other folder is the owner's.
+- The machine setup reads only `setup/` and the files it points to, such as harness files in `harnesses.json`; every other folder is the owner's.
 - A change to the shape of a workstation repo changes the dotfiles template first, then the repo.
 
 ## Creation
@@ -118,4 +118,5 @@ text = """
 4. Run `./scripts/install-hooks.sh`.
 5. Write `setup/instructions.toml` with this account's roles and topics.
    Add `installs.json`, `permissions.json` and `harnesses.json` only when the account needs them.
-6. Add the repo to each of the account's machines with the machine setup, after the dotfiles.
+6. Add the repo to the source list of each of the account's machines with the machine setup, after the dotfiles.
+   A machine can give each source an instruction on how to use it, such as skipping an install group.

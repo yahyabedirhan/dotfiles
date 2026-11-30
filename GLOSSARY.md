@@ -35,8 +35,12 @@ An agent follows it to start a source of that kind.
 **Setup source**:
 A repo's `setup/` folder, which the machine setup reads.
 
-**Pointer**:
-The file `~/.config/agents/source.md` on each machine, which names each setup source and its clone.
+**Source list**:
+The file `~/.config/agents/sources.toml` on each machine, which lists its setup sources in the order the machine setup reads them, each with its repository, its clone and an optional instruction on how to use it.
+
+**Default pattern**:
+The files in a source's `setup/` folder, in the format the machine setup reads directly.
+Content in another shape is read by the agent running the machine setup.
 
 **Guardrail**:
 A permission or hook that enforces what can't happen, whatever an agent thinks.

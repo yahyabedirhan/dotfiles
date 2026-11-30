@@ -62,7 +62,7 @@ Every folder has an `index.md` that only points at its files, one line per file.
 ### GLOSSARY.md
 
 - **Job:** defines every term once, by what it names.
-- **Starting terms:** setup source, pointer, machine setup, harness, environment, session, session host, worktree tool, and one group of terms per tool.
+- **Starting terms:** setup source, source list, default pattern, machine setup, harness, environment, session, session host, worktree tool, and one group of terms per tool.
 
 ### DESIGN.md
 

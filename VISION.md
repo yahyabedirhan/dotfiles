@@ -1,0 +1,23 @@
+# Vision
+
+This repository holds the mechanics of how one person works with coding agents.
+It is the single source for that setup, and it is public so that any machine can use it.
+
+## Purpose
+
+- Set up a new machine the same way every time, from one source.
+- Keep one set of words for the parts of an agent setup, used the same way across tools.
+- Show a working setup that others can read, learn from and fork.
+
+## Contents
+
+- **Setup sources.** What the machine setup reads: instructions, permissions, installs and each harness's files.
+- **Tools.** How each tool is installed, configured and driven, with a copy of its config.
+- **Harnesses.** Each coding agent's config, instructions and plugins, per environment.
+- **Frameworks and platforms.** How a project uses each one.
+- **Glossary.** Each term defined once, by what it names.
+
+## Test for a new line
+
+A line belongs here when it says what is set up, or how a tool is driven.
+A line that any reader could apply on their own machine fits best.

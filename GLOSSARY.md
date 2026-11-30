@@ -33,7 +33,8 @@ The design document of one kind of source, in `templates/`.
 An agent follows it to start a source of that kind.
 
 **Setup source**:
-A repo's `setup/` folder, which the machine setup reads.
+Anything the machine setup reads to set up a machine, such as a repo.
+A source in the default pattern has a `setup/` folder, and the machine setup reads only that folder and the files it points to.
 
 **Source list**:
 The file `~/.config/agents/sources.toml` on each machine, which lists its setup sources in the order the machine setup reads them, each with its repository, its clone and an optional instruction on how to use it.

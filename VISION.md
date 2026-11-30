@@ -19,5 +19,5 @@ It is the single source for that setup, and it is public so that any machine can
 
 ## Test for a new line
 
-A line belongs here when it says what is set up, or how a tool is driven.
-A line that any reader could apply on their own machine fits best.
+A line belongs here when it is mechanics: what is set up, how a tool is driven, or how a tool behaves.
+Any reader could apply it on their own machine.

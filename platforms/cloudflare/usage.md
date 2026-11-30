@@ -2,12 +2,18 @@
 
 ## Configure a project
 
-- **`wrangler.jsonc`:** `name` must equal the Worker's name, or the build fails. `assets.directory` points at the static build. A `routes` entry with `custom_domain: true` makes Cloudflare create the DNS record and the certificate.
-- **Unknown paths:** `not_found_handling: "404-page"` serves `404.html` with status 404. A Worker script can answer the rest itself, such as plain text for an agent.
-- **Headers and redirects:** a `_headers` file sets cache and security headers, and a `_redirects` file keeps old addresses working. Both go into the build output.
+- **`wrangler.jsonc`:** `name` must equal the Worker's name, or the build fails.
+  `assets.directory` points at the static build.
+  A `routes` entry with `custom_domain: true` makes Cloudflare create the DNS record and the certificate.
+- **Unknown paths:** `not_found_handling: "404-page"` serves `404.html` with status 404.
+  A Worker script can answer the rest itself, such as plain text for an agent.
+- **Headers and redirects:** a `_headers` file sets cache and security headers, and a `_redirects` file keeps old addresses working.
+  Both go into the build output.
 - **Node:** Workers Builds picks the Node version from `.nvmrc`, from `engines` in `package.json`, or from the `NODE_VERSION` build variable.
-- **Build variables:** a key the build inlines, such as an analytics key, is a build variable on the trigger. A variable set only on the Worker at runtime never reaches a static build.
-- **Build token:** one build token can deploy several Workers. `cf builds tokens list` shows the ones on the account.
+- **Build variables:** a key the build inlines, such as an analytics key, is a build variable on the trigger.
+  A variable set only on the Worker at runtime never reaches a static build.
+- **Build token:** one build token can deploy several Workers.
+  `cf builds tokens list` shows the ones on the account.
 
 ## Deploy
 
@@ -22,9 +28,12 @@ To roll back, run `npx wrangler rollback`.
 ## Set up a new site
 
 1. Make the Worker's `name` in `wrangler.jsonc` the name the Worker will have, and deploy it once by hand.
-2. Give the Cloudflare GitHub app access to the repository, which needs the account owner: at https://github.com/settings/installations, **Configure** next to **Cloudflare Workers and Pages**, then add the repository under **Repository access**. The app sees only the repositories listed there. Without this step the connection and the trigger still save and a build started by hand still succeeds, but GitHub never tells Cloudflare about a push, so `main` never deploys.
+2. Give the Cloudflare GitHub app access to the repository, which needs the account owner: at https://github.com/settings/installations, **Configure** next to **Cloudflare Workers and Pages**, then add the repository under **Repository access**.
+   The app sees only the repositories listed there.
+   Without this step the connection and the trigger still save and a build started by hand still succeeds, but GitHub never tells Cloudflare about a push, so `main` never deploys.
 3. Connect the repository: `cf builds repos connections upsert`, with the GitHub account and repository IDs from `gh api`.
-4. Create the production trigger: `cf builds triggers create --body '<json>'`, with the Worker's tag, the repository connection, a build token from `cf builds tokens list`, the build and deploy commands, the branch and the root directory, such as `/site` for a site in a subfolder. Copy an existing trigger's shape from `cf builds triggers list`.
+4. Create the production trigger: `cf builds triggers create --body '<json>'`, with the Worker's tag, the repository connection, a build token from `cf builds tokens list`, the build and deploy commands, the branch and the root directory, such as `/site` for a site in a subfolder.
+   Copy an existing trigger's shape from `cf builds triggers list`.
 5. Set the build variables, which needs the account owner, as [What agents can do](#what-agents-can-do) says.
 6. Start the first build: `cf builds create <trigger-uuid> --branch main`, then read its log.
 7. Push a commit to `main` and check that it builds by itself: a build in `cf builds list` with the commit's hash, and the `Workers Builds: <worker>` check on the commit.

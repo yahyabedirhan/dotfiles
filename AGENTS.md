@@ -1,24 +1,18 @@
 # AGENTS.md
 
 Rules for agents that maintain this repository.
-Read [VISION.md](VISION.md), [GLOSSARY.md](GLOSSARY.md) and [DESIGN.md](DESIGN.md) before a change, and check the change against the vision.
+Read [VISION.md](VISION.md), [GLOSSARY.md](GLOSSARY.md) and [DESIGN.md](DESIGN.md) before a change.
 
 ## Content
 
-- Add a line only when it passes [VISION.md](VISION.md) > 'Test for a new line'.
-- Keep a reason only when it is about how a tool behaves, such as a key that collides with another.
-- Keep personal information out: names of people, usernames, emails, home paths, IP addresses, hostnames, account names, machine names and tokens.
-  Write `$HOME`, `<user>`, `<host>` and `<machine>` instead.
+- Add a line only when it is mechanics, as [VISION.md](VISION.md) > 'Test for a new line' defines.
+- Write placeholders in place of personal information: `$HOME` for a home path, `<user>` for a username, `<host>` for a hostname or IP address, and `<machine>` for a machine name.
+  Names of people, emails, account names and tokens have no place here.
 - Link only to files in this repository and to public sources.
-- Use each term as [GLOSSARY.md](GLOSSARY.md) defines it.
-  Add a new term there before a page uses it.
 
 ## Layout
 
-- Put each file where [DESIGN.md](DESIGN.md) > 'Layout' says.
-- Copy the shape of the new file's siblings.
-  When no shape fits, change [DESIGN.md](DESIGN.md) first.
-- Give every folder an `index.md` that only points at its files, one line per file.
+Put each file where [DESIGN.md](DESIGN.md) says, in the shape it gives.
 
 ## Writing
 
@@ -26,11 +20,12 @@ Read [VISION.md](VISION.md), [GLOSSARY.md](GLOSSARY.md) and [DESIGN.md](DESIGN.m
 - Name each section with a noun phrase, and keep a heading that another file points to.
 - Put files, paths, commands and keys in backticks.
 - Point to a section as `file.md` > 'Section'.
-- Do not overuse the em dash.
+- Use commas, colons and full stops in place of the em dash.
 
 ## Leak check
 
-- Run `./scripts/install-hooks.sh` once after cloning.
+- Before the first commit in a clone, run `./scripts/install-hooks.sh`.
+  The check is installed when it prints `pre-commit hook installed`.
   Every commit then runs gitleaks on the staged changes.
 - The hook reads [.gitleaks.toml](.gitleaks.toml), and `.gitleaks.local.toml` when it exists.
   The local file is gitignored and holds terms that must never appear here, so keep it on the machine only.

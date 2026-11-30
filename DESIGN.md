@@ -11,9 +11,10 @@ What belongs here is in [VISION.md](VISION.md).
 4. **`index.md` only points.** One line per file, saying its role.
 5. **Config copies are named like the real file.** They sit in a `config/` folder.
    A partial copy says it holds only the keys the machine setup writes.
-6. **Same kind, same shape.** Every tool folder follows one shape.
+6. **Same kind, same shape.** Every folder of one kind follows one shape.
    A new file copies the shape of its siblings.
-7. **One vocabulary.** Every term is defined once, in [GLOSSARY.md](GLOSSARY.md).
+   When no shape fits, change this file first.
+7. **One vocabulary.** Every term is defined once, in [GLOSSARY.md](GLOSSARY.md), before a page uses it.
 8. **Each page stands alone.** A page links only to files in this repository and to public sources.
 
 ## Layout
@@ -30,14 +31,13 @@ dotfiles/
 ├── scripts/          # repository maintenance: install-hooks.sh
 ├── tools/
 │   ├── index.md
-│   └── <tool>/       # diagram-design, exa, gh, ghostty, herdr, kokoro,
-│                     # playwright, remotion, treehouse
+│   └── <tool>/       # one folder per tool that is not a harness
 ├── frameworks/
 │   ├── index.md
-│   └── <framework>/  # astro
+│   └── <framework>/  # one folder per framework
 └── platforms/
     ├── index.md
-    └── <platform>/   # cloudflare
+    └── <platform>/   # one folder per platform
 ```
 
 Each later folder gets its own shape here before its first file: `setup/` and `harnesses/`.

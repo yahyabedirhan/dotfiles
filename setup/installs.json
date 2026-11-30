@@ -1,0 +1,120 @@
+{
+  "skills": [
+    {
+      "source": "herdrdev/herdr",
+      "skills": [
+        "herdr"
+      ]
+    },
+    {
+      "source": "mattpocock/skills",
+      "skills": [
+        "grill-me",
+        "grilling",
+        "grill-with-docs",
+        "code-review",
+        "wayfinder",
+        "prototype",
+        "research",
+        "wait-what",
+        "writing-for-agents",
+        "codebase-design",
+        "domain-modeling",
+        "tdd",
+        "diagnosing-bugs"
+      ]
+    },
+    {
+      "source": "upstash/context7",
+      "skills": [
+        "find-docs"
+      ]
+    },
+    {
+      "source": "vercel-labs/skills",
+      "skills": [
+        "find-skills"
+      ]
+    },
+    {
+      "source": "emilkowalski/skill",
+      "skills": [
+        "write-swift",
+        "apple-design"
+      ]
+    },
+    {
+      "source": "anthropics/skills",
+      "skills": [
+        "skill-creator"
+      ]
+    },
+    {
+      "source": "cathrynlavery/diagram-design",
+      "skills": [
+        "diagram-design"
+      ]
+    },
+    {
+      "source": "wheresryan22/anatomy",
+      "skills": [
+        "anatomy"
+      ]
+    }
+  ],
+  "plugins": [
+    {
+      "name": "skill-creator",
+      "kind": "bundle",
+      "source": "skill-creator@claude-plugins-official",
+      "harnesses": [
+        "claude-code",
+        "cursor"
+      ]
+    },
+    {
+      "name": "swift-lsp",
+      "kind": "bundle",
+      "source": "swift-lsp@claude-plugins-official",
+      "harnesses": [
+        "claude-code"
+      ]
+    },
+    {
+      "name": "playwright",
+      "kind": "bundle",
+      "source": "playwright@claude-plugins-official",
+      "target": [
+        "local"
+      ],
+      "harnesses": [
+        "claude-code"
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "name": "herdr-claude",
+      "check": "! command -v claude >/dev/null || herdr integration status | grep -q '^claude: current'",
+      "install": "herdr integration install claude"
+    },
+    {
+      "name": "herdr-codex",
+      "check": "! command -v codex >/dev/null || herdr integration status | grep -q '^codex: current'",
+      "install": "herdr integration install codex"
+    },
+    {
+      "name": "herdr-pi",
+      "check": "! command -v pi >/dev/null || herdr integration status | grep -q '^pi: current'",
+      "install": "herdr integration install pi"
+    },
+    {
+      "name": "cf-cli",
+      "target": [
+        "local"
+      ],
+      "check": "command -v cf >/dev/null && cf --version",
+      "install": "npm install --global cf"
+    }
+  ]
+}

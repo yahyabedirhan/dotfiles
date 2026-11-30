@@ -1,0 +1,72 @@
+version = 1
+
+# The mechanical parts of the global-level instructions.
+# The machine setup copies each topic below into the shared global instructions file.
+
+[roles]
+# Agent sessions run in herdr so a pane can outlive the terminal that started it.
+session-host = "herdr"
+# Pre-warmed worktrees, leased and returned, instead of `git worktree add` by hand.
+worktree-tool = "treehouse"
+# Where a session saves a handoff, as `<date>-<topic>.md`, outside every repo so it is never committed.
+handoff-folder = "~/.agents/.handoff"
+
+[[topic]]
+id = "core-glossary"
+section = "glossary"
+text = """
+The words you and I share, for any harness or session host. Each tool that fills a role in the environment defaults has its own glossary there.
+
+- **global-level instructions**: this file.
+- **project-level instructions**: a project's own instructions, read in every session in that project.
+- **local machine**: the machine I work from, typically my macOS. Named from my side, wherever the agent runs.
+- **remote machine**: every other machine my agents run on, typically a VPS on a Linux distribution. Named from my side, wherever the agent runs.
+- **session**: one agent conversation.
+- **remote session**: a session that runs anywhere but my local machine: on one of my remote machines, or in a managed cloud agent, such as Claude's, Cursor's or ChatGPT's.
+- **maintainer**: the person who owns a repository and decides what it does. On its own the word means the human maintainer, primarily me. A maintainer agent is named as one.
+- **handoff**: a note for a future agent.
+- **handover**: starting a new session and giving it the work, wherever it runs.
+- **effort**: a spec, its tickets and one pull request.
+- **reasoning effort**: the model's low, medium or high.
+- **human-readable**: structured for a person to scan, rather than a wall of text only an agent could parse.
+"""
+
+[[topic]]
+id = "herdr-glossary"
+section = "tool-glossary"
+title = "Herdr glossary"
+text = """
+Herdr is my session host. My general words map onto its parts like this:
+
+- **workspace**: a Herdr sidebar workspace, one per repo.
+- **sub-workspace**: a linked worktree workspace under a workspace, for one branch.
+- **tab**: holds panes.
+- **pane**: a split in a tab; a session runs in a pane.
+- **handover**: opens its session in a new pane, tab, workspace or sub-workspace, or on another machine through its saved Herdr machine.
+"""
+
+[[topic]]
+id = "sessions"
+section = "workflow"
+title = "Sessions"
+text = """
+- To continue another session's work, read its pane or transcript. Send it input only when I ask: waking an idle session with an uncached history costs many tokens.
+"""
+
+[[topic]]
+id = "handing-me-commands"
+section = "workflow"
+title = "Handing me commands"
+text = """
+- When I must run a command, give each step a one-line reason and its own code block, ready to copy. Never put a command in a table cell: a multi-line command can't be copied from one.
+"""
+
+[[topic]]
+id = "machine-access"
+section = "workflow"
+title = "Machine access"
+text = """
+- Drive and check web pages with Playwright by default: its MCP server, or a project's own `playwright` package in a script.
+  Use Claude in Chrome only when Playwright isn't enough, such as a page that needs my own sign-in or my real Chrome, and say why.
+- Ask before using SSH. Each machine's agent manages its own Herdr server locally.
+"""

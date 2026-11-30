@@ -6,7 +6,7 @@ Each term names one part of an agent setup.
 ## Agent setup
 
 **Harness**:
-The program an agent runs in, such as Claude Code, Codex, Cursor, opencode or Pi.
+The program an agent runs in, such as Claude Code, Cursor, Codex, opencode, Pi or Grok Bot.
 
 **Environment**:
 One place a harness runs, such as its CLI, its desktop app or its cloud agents.
@@ -17,13 +17,20 @@ One agent conversation.
 _Avoid_: session (for the Herdr server)
 
 **Machine setup**:
-The workflow that makes one machine ready for agents: every harness gets its instructions, permissions, plugins and skills, and the result is checked.
+The workflow that makes one machine ready for agents: every harness gets the global-level instructions, the guardrails, the sandbox, the plugins and the skills that the setup sources ask for, then the result is checked.
+_Avoid_: setup (alone, as the one doing the work)
+
+**Guardrail**:
+A permission or hook that enforces what can't happen, whatever an agent thinks.
+_Avoid_: rule (for something only written as an instruction)
 
 **Plugin**:
 Anything a harness plugs in for new tools: a plugin bundle or a standalone MCP server.
+_Avoid_: extension, integration
 
 **MCP server**:
 A server that gives a harness tools over the Model Context Protocol.
+Configured on its own, such as an entry in `~/.cursor/mcp.json`, it is a plugin with only an MCP server; inside a plugin bundle, it is part of that plugin.
 
 **Permission row**:
 One rule that allows, asks about or denies a tool call, by meaning, in every harness.
@@ -35,7 +42,7 @@ A script every harness runs before each tool call, which applies the permission 
 The program that agent sessions run in, such as Herdr.
 
 **Handoff**:
-A note for a future agent.
+A written note for some future agent.
 _Avoid_: handover (for the note)
 
 **Handover**:
@@ -52,10 +59,12 @@ The program that makes, leases and frees worktrees, such as treehouse.
 A worktree reserved for one holder until it is returned.
 
 **Local machine**:
-The machine a person works from.
+The machine you work from, typically a Mac.
+Named from your side, wherever the agent runs.
 
 **Remote machine**:
-Every other machine the agents run on, such as a VPS.
+Every other machine the agents run on, typically a VPS on a Linux distribution, reached through its saved Herdr machine.
+Named from your side, wherever the agent runs.
 
 ## Herdr
 
@@ -64,18 +73,17 @@ The Herdr process on one machine, holding all its workspaces.
 _Avoid_: session
 
 **Workspace**:
-A Herdr sidebar workspace, one per repository.
+A Herdr sidebar workspace, one per repo.
 
 **Sub-workspace**:
-A linked worktree workspace under a repository's workspace, for one branch.
+A linked worktree workspace under a repo's workspace, for one branch.
 _Avoid_: tab, a separate top-level workspace
 
 **Tab**:
 A part of a workspace that holds panes.
 
 **Pane**:
-A split in a tab.
-One session runs in one pane.
+A split in a tab; a session runs in a pane.
 
 **Saved Herdr machine**:
 A remote machine that Herdr knows by its profile and label, reached with `herdr --remote <machine>`.

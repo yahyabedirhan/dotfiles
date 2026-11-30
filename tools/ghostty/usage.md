@@ -1,5 +1,4 @@
-# Ghostty usage
+# Using Ghostty
 
-- **Theme:** one fixed theme, `Cutie Pro`.
-- **Binary:** the binary is not on `PATH`.
-  To list the bundled themes, run `/Applications/Ghostty.app/Contents/MacOS/ghostty +list-themes`.
+- **One fixed theme,** `Cutie Pro`.
+- **The binary is not on `PATH`.** To list the bundled themes, call `/Applications/Ghostty.app/Contents/MacOS/ghostty +list-themes`.

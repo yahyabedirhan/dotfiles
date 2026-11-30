@@ -1,9 +1,8 @@
 # ghostty
 
-A terminal emulator, used as a plain container for Herdr.
-It has no native tabs, splits or prefix keys that collide with Herdr's.
+Terminal emulator, used as a plain container for herdr: no native tabs, splits or prefix keys to fight with.
 
-- [usage.md](usage.md) - the theme and the binary
+- [usage.md](usage.md) - day-to-day usage
 - [config/](config/index.md) - the config copy
 
 Docs: https://ghostty.org/docs

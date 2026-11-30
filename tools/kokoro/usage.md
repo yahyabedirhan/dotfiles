@@ -1,11 +1,10 @@
-# Kokoro usage
+# Using Kokoro
 
 ## Voices
 
-- Pass `repo_id="hexgrad/Kokoro-82M"` to `KPipeline` to silence the "defaulting repo_id" warning.
-- A voice id's first letter is its language: `af_` and `am_` are American female and male, `bf_` and `bm_` British.
-- `af_heart` is the default.
-  Others tried: `af_bella`, `am_michael`, `am_fenrir`, `bf_emma`, `bm_george`, `bm_lewis`.
+Passing `repo_id="hexgrad/Kokoro-82M"` to `KPipeline` silences the "defaulting repo_id" warning.
+A voice id's first letter is its language: `af_`/`am_` American female and male, `bf_`/`bm_` British.
+`af_heart` is the default; others tried: `af_bella`, `am_michael`, `am_fenrir`, `bf_emma`, `bm_george`, `bm_lewis`.
 
 ## Pronunciation
 

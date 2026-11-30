@@ -22,7 +22,7 @@ It covers more than 2,900 API operations and prints JSON by default.
 
 On a remote machine, `cf auth login --no-browser` prints a link to approve from another device.
 
-## Verification
+## Verified
 
-- 2026-10-23, on macOS: `cf` 1.0.0-beta.20 signed in with OAuth.
+- 2026-10-23, on the Mac: `cf` 1.0.0-beta.20 signed in with OAuth.
   It read the Workers and their build triggers, connected a repository, created a trigger and started a build.

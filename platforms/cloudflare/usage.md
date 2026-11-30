@@ -1,4 +1,4 @@
-# Cloudflare usage
+# Using Cloudflare
 
 ## Configure a project
 
@@ -34,7 +34,7 @@ To roll back, run `npx wrangler rollback`.
 3. Connect the repository: `cf builds repos connections upsert`, with the GitHub account and repository IDs from `gh api`.
 4. Create the production trigger: `cf builds triggers create --body '<json>'`, with the Worker's tag, the repository connection, a build token from `cf builds tokens list`, the build and deploy commands, the branch and the root directory, such as `/site` for a site in a subfolder.
    Copy an existing trigger's shape from `cf builds triggers list`.
-5. Set the build variables, which needs the account owner, as [What agents can do](#what-agents-can-do) says.
+5. Set the build variables, which needs the account owner (see below).
 6. Start the first build: `cf builds create <trigger-uuid> --branch main`, then read its log.
 7. Push a commit to `main` and check that it builds by itself: a build in `cf builds list` with the commit's hash, and the `Workers Builds: <worker>` check on the commit.
 

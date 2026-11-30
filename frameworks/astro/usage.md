@@ -1,4 +1,4 @@
-# Astro usage
+# Using Astro
 
 ## Set up a site
 

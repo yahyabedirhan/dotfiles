@@ -22,7 +22,7 @@ Read a file before you copy it to your machine: it is one person's setup.
 ## Contributing
 
 Run `./scripts/install-hooks.sh` once after cloning.
-It installs the gitleaks pre-commit hook that keeps secrets and personal information out of the repository.
+It installs the gitleaks pre-commit hook that keeps secrets and personal information out of the repo.
 
 ## License
 

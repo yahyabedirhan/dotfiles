@@ -30,7 +30,8 @@ dotfiles/
 ├── scripts/          # repository maintenance: install-hooks.sh
 └── tools/
     ├── index.md
-    └── <tool>/       # herdr
+    └── <tool>/       # diagram-design, exa, gh, ghostty, herdr, kokoro,
+                      # playwright, remotion, treehouse
 ```
 
 Each later folder gets its own shape here before its first file: `setup/`, `harnesses/`, `frameworks/` and `platforms/`.

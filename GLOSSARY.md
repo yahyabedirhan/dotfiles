@@ -16,6 +16,21 @@ _Avoid_: machine (an environment runs on a machine)
 One agent conversation.
 _Avoid_: session (for the Herdr server)
 
+**Machine setup**:
+The workflow that makes one machine ready for agents: every harness gets its instructions, permissions, plugins and skills, and the result is checked.
+
+**Plugin**:
+Anything a harness plugs in for new tools: a plugin bundle or a standalone MCP server.
+
+**MCP server**:
+A server that gives a harness tools over the Model Context Protocol.
+
+**Permission row**:
+One rule that allows, asks about or denies a tool call, by meaning, in every harness.
+
+**Pre-tool hook**:
+A script every harness runs before each tool call, which applies the permission rows.
+
 **Session host**:
 The program that agent sessions run in, such as Herdr.
 

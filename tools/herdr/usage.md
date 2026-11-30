@@ -18,7 +18,7 @@ Keybindings are in the live help, `ctrl+b ?`, and in the [docs](https://herdr.de
 - **Install the Claude Code integration** with `herdr integration install claude`.
   The sidebar then tracks each agent's state.
   It writes a machine-specific hook path into `~/.claude/settings.json`, so run it on each machine instead of copying the file.
-- **Run Herdr inside a terminal without its own tabs or splits,** such as Ghostty.
+- **Run Herdr inside a terminal without its own tabs or splits,** such as [Ghostty](../ghostty/index.md).
   A terminal's own tabs and keybindings collide with the `ctrl+b` prefix.
 - **Label each saved Herdr machine.**
   `herdr machine list` shows each `profile-id`.
@@ -39,7 +39,7 @@ Closing its tab kills the agent mid-task.
 
 ## Sibling agents
 
-Every agent runs in its own tab, at its own worktree from the worktree tool.
+Every agent runs in its own tab, at its own worktree from the worktree tool, such as [treehouse](../treehouse/usage.md).
 An agent in one pane drives the others:
 
 1. It creates each tab with `--cwd <worktree-path> --no-focus`.

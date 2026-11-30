@@ -19,7 +19,6 @@ The words you and I share, for any harness or session host. Each tool that fills
 
 - **global-level instructions**: this file.
 - **project-level instructions**: a project's own instructions, read in every session in that project.
-- **public skills**: my skills repo.
 - **local machine**: the machine I work from, typically my macOS. Named from my side, wherever the agent runs.
 - **remote machine**: every other machine my agents run on, typically a VPS on a Linux distribution. Named from my side, wherever the agent runs.
 - **session**: one agent conversation.

@@ -21,12 +21,31 @@ The workflow that makes one machine ready for agents: every harness gets the glo
 _Avoid_: setup (alone, as the one doing the work)
 
 **Dotfiles**:
-The public source for the mechanics of an agent setup, read by every account.
+The public source for the mechanics of an agent setup, read by every machine.
 Its design is [templates/dotfiles.md](templates/dotfiles.md).
 
 **Workstation**:
-A private source for everything personal to one account.
-Each account has its own, and its design is [templates/workstation.md](templates/workstation.md).
+A private source for everything personal to the owner.
+Its design is [templates/workstation.md](templates/workstation.md).
+
+**Owner**:
+The person a workstation belongs to: whose preferences, conventions, accounts and machines it holds, and who decides what it may share.
+_Avoid_: account (for the person), user (in page prose)
+
+**Sharing index**:
+The file `SHARING.md` in a workstation, which lists the parts the owner may share outside the repo.
+A part it does not list is private.
+
+**Shareable**:
+Named in the sharing index: private content the owner may share outside the repo.
+_Avoid_: public (for shareable content)
+
+**Leak check**:
+A fast, rule-based check that stops a commit whose content or message holds a secret or a listed private term.
+
+**Leak review**:
+An agent's reading of a change for anything that tells a reader more than it should, done as part of code review.
+_Avoid_: leak check (for the agent's reading)
 
 **Template**:
 The design document of one kind of source, in `templates/`.

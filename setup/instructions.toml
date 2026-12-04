@@ -29,8 +29,8 @@ The words you and I share, for any harness or session host. Each tool that fills
 - **effort**: a spec, its tickets and one pull request.
 - **reasoning effort**: the model's low, medium or high.
 - **human-readable**: structured for a person to scan, rather than a wall of text only an agent could parse.
-- **dotfiles**: the public source for the mechanics of my agent setup: what is set up and how each tool is driven, with nothing personal. Any of my accounts can read it.
-- **workstation**: a private source for everything personal to one account: preferences, conventions, permissions, accounts and machines. Each account has its own.
+- **dotfiles**: the public source for the mechanics of my agent setup: what is set up and how each tool is driven, with nothing personal. Any machine can read it.
+- **workstation**: a private source for everything personal: preferences, conventions, permissions, accounts and machines.
 """
 
 [[topic]]
@@ -78,11 +78,11 @@ id = "sources"
 section = "workflow"
 title = "Sources"
 text = """
-- My setup comes from two kinds of source: dotfiles and workstation. A machine reads dotfiles first, then the workstation of its account.
+- My setup comes from two kinds of source: dotfiles and workstation. A machine reads dotfiles first, then the workstation.
 - A line goes in dotfiles only when it is right, unchanged, on another person's machine with the same tools, and says nothing about who I am or why I chose it. Everything else goes in the workstation.
 - Dotfiles holds tool roles, tool glossaries, public installs, harness files that drive a tool, and the templates. It never holds a person's name, account, repository, folder path or reason.
 - A workstation holds my working agreement, glossary, workflow, team conventions, permissions, accounts and machines, and anything else personal, such as notes or a journal. The machine setup reads only its `setup/` folder.
-- To start a source, follow the template in dotfiles for its kind: `templates/dotfiles.md` or `templates/workstation.md`. A new account starts its own workstation from the template and reads the same dotfiles.
-- Each machine lists its sources in its source list, `~/.config/agents/sources.toml`: dotfiles first, then the workstation of its account. An entry can carry an instruction on how to use that source on that machine.
+- To start a source, follow the template in dotfiles for its kind: `templates/dotfiles.md` or `templates/workstation.md`. A new workstation starts from the template and reads the same dotfiles.
+- Each machine lists its sources in its source list, `~/.config/agents/sources.toml`: dotfiles first, then the workstation. An entry can carry an instruction on how to use that source on that machine.
 - When unsure where a line belongs, put it in the workstation. Moving a line to dotfiles later is safe; taking a personal line back out of a public history is not.
 """

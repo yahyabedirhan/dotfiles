@@ -7,8 +7,8 @@ This repo follows it, and another person's dotfiles repo can start from it.
 
 A dotfiles repo is the public source for the mechanics of an agent setup.
 It says what is set up and how each tool is driven.
-It holds nothing personal, so any account and any machine can read it.
-The machine setup reads its `setup/` folder before the workstation of the account.
+It holds nothing personal, so any machine can read it.
+The machine setup reads its `setup/` folder before the workstation.
 
 ## Layout
 
@@ -25,7 +25,7 @@ dotfiles/
 ├── .gitignore            includes .gitleaks.local.toml, .scratch/ and .handoff/
 ├── scripts/
 │   ├── index.md
-│   └── install-hooks.sh  installs the gitleaks pre-commit hook
+│   └── install-hooks.sh  installs the gitleaks hooks for staged changes and commit messages
 ├── setup/                what the machine setup reads
 │   ├── index.md
 │   ├── instructions.toml the mechanical parts of the global-level instructions
@@ -58,6 +58,7 @@ Every folder has an `index.md` that only points at its files, one line per file.
 - **Sections:** Content, Layout, Communication Style, Writing, Leak check.
 - **Content:** add a line only when it passes the test in `VISION.md`; keep personal information and personal values out; name a role and never its value.
 - **Leak check:** run `./scripts/install-hooks.sh` before the first commit in a clone; never skip the hook.
+- **Leak review:** before a pull request opens, an agent reads the whole change and its commit messages for anything that tells a reader more than it should, and rewrites the branch's history when it finds a leak.
 
 ### GLOSSARY.md
 

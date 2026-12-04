@@ -35,8 +35,10 @@ A change to the shape of the repo changes [templates/dotfiles.md](templates/dotf
 
 - Before the first commit in a clone, run `./scripts/install-hooks.sh`.
   The check is installed when it prints `pre-commit hook installed`.
-  Every commit then runs gitleaks on the staged changes.
+  Every commit then runs gitleaks on the staged changes and on its message.
 - The hook reads [.gitleaks.toml](.gitleaks.toml), and `.gitleaks.local.toml` when it exists.
   The local file is gitignored and holds terms that must never appear here, so keep it on the machine only.
 - When the hook blocks a commit, remove the finding.
   Never skip the hook.
+- Before a pull request opens, an agent does a leak review of the whole change and its commit messages.
+  When it finds a leak, rewrite the branch's history so no commit holds it.

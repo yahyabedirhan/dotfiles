@@ -28,6 +28,10 @@ Its design is [templates/dotfiles.md](templates/dotfiles.md).
 A private source for everything personal to its owner.
 Its design is [templates/workstation.md](templates/workstation.md).
 
+**Owner**:
+The person a workstation belongs to: whose preferences, conventions, accounts and machines it holds, and who decides what it may share.
+_Avoid_: account (for the person), user (in page prose)
+
 **Sharing index**:
 The file `SHARING.md` in a workstation, which lists the parts its owner may share outside the repo.
 A part it does not list is private.

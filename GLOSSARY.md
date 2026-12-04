@@ -25,7 +25,7 @@ The public source for the mechanics of an agent setup, read by every machine.
 Its design is [templates/dotfiles.md](templates/dotfiles.md).
 
 **Workstation**:
-A private source for everything personal to its owner.
+A private source for everything personal to the owner.
 Its design is [templates/workstation.md](templates/workstation.md).
 
 **Owner**:
@@ -33,7 +33,7 @@ The person a workstation belongs to: whose preferences, conventions, accounts an
 _Avoid_: account (for the person), user (in page prose)
 
 **Sharing index**:
-The file `SHARING.md` in a workstation, which lists the parts its owner may share outside the repo.
+The file `SHARING.md` in a workstation, which lists the parts the owner may share outside the repo.
 A part it does not list is private.
 
 **Shareable**:

@@ -5,7 +5,7 @@ A new workstation starts from it.
 
 ## Purpose
 
-A workstation repo is the private source for everything personal to its owner.
+A workstation repo is the private source for everything personal to the owner.
 It holds the owner's preferences, conventions, permissions, accounts and machines.
 It can also hold anything else the owner wants, such as notes or a journal.
 The machine setup reads only its `setup/` folder and the files `setup/` points to, after the dotfiles.
@@ -15,7 +15,7 @@ Everything in it is private, except the parts its sharing index lists as shareab
 
 ```text
 workstation/
-├── README.md             what the repo is, for its owner
+├── README.md             what the repo is, for the owner
 ├── AGENTS.md             rules for agents working in the repo; points to the dotfiles Sources topic
 ├── CLAUDE.md             a link to AGENTS.md
 ├── DESIGN.md             follows this template; adds the repo's own folders

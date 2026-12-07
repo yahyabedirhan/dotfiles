@@ -15,7 +15,7 @@ It is the single source for that setup, and it is public so that any machine can
 - **Tools.** How each tool is installed, configured and driven, with a copy of its config.
 - **Harnesses.** Each coding agent's config, instructions and plugins, per environment.
 - **Frameworks and platforms.** How a project is set up with each framework, and configured and deployed on each platform.
-- **Templates.** The design of each kind of source, dotfiles and workstation, so any account can start one.
+- **Templates.** The design of each kind of source, dotfiles and workstation, so anyone can start one.
 - **Glossary.** Each term defined once, by what it names.
 
 ## Test for a new line

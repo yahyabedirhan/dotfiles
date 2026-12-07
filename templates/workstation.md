@@ -9,7 +9,7 @@ A workstation repo is the private source for everything personal to the owner.
 It holds the owner's preferences, conventions, permissions, accounts and machines.
 It can also hold anything else the owner wants, such as notes or a journal.
 The machine setup reads only its `setup/` folder and the files `setup/` points to, after the dotfiles.
-Everything in it is private, except the parts its sharing index lists as shareable.
+Everything in it is private.
 
 ## Layout
 
@@ -20,7 +20,6 @@ workstation/
 ├── CLAUDE.md             a link to AGENTS.md
 ├── DESIGN.md             follows this template; adds the repo's own folders
 ├── GLOSSARY.md           optional: the owner's own terms, beyond the dotfiles glossary
-├── SHARING.md            optional: the sharing index, the parts the owner may share outside the repo
 ├── .gitleaks.toml        pattern-only leak rules
 ├── .gitignore            includes .scratch/ and .handoff/
 ├── scripts/
@@ -59,21 +58,6 @@ Every folder has an `index.md` that only points at its files, one line per file.
 
 - **Job:** says where things are in this repo and how they work together.
 - **Layout:** says the repo follows the dotfiles `templates/workstation.md`, then lists only what this repo adds.
-
-### SHARING.md
-
-- **Job:** the sharing index: the list of what the owner may share outside the repo.
-- **Default:** everything is private. A part is shareable only when a row here names it.
-- **Rows:** one per shareable part: a whole file, a section of a file by its heading, or a `setup/` entry by its `id`. Each row says why the part is shareable, in one line.
-- **Mixed files:** a file with shareable and private content groups its shareable content under its own headings, and the index names those headings. No file is copied to hold one half.
-- **Checks:** the fast leak check reads the shareable parts on every commit. A shareable part holds no term from the owner's private term list.
-
-```markdown
-| Part | Kind | Why it is shareable |
-|---|---|---|
-| `PRINCIPLES.md` > 'Principles' | section | how the owner works with agents, with no names |
-| `setup/instructions.toml` > `writing` | topic | a writing rule that holds anywhere |
-```
 
 ### setup/instructions.toml
 
@@ -181,7 +165,6 @@ A runbook holds steps, not results.
 ## Rules
 
 - Anything personal belongs here, and nothing here is copied into the dotfiles.
-- Everything is private unless `SHARING.md` lists it.
 - A topic `id` or a role lives in one source only.
 - The machine setup reads only `setup/` and the files it points to, such as harness files in `harnesses.json`; every other folder is the owner's.
 - A change to the shape of a workstation repo changes the dotfiles template first, then the repo.

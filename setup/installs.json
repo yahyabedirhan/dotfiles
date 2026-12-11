@@ -109,6 +109,11 @@
       "install": "herdr integration install pi"
     },
     {
+      "name": "herdr-grok",
+      "check": "! command -v grok >/dev/null || herdr integration status | grep -q '^grok: current'",
+      "install": "herdr integration install grok"
+    },
+    {
       "name": "cf-cli",
       "target": [
         "local"

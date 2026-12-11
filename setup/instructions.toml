@@ -22,7 +22,7 @@ The words you and I share, for any harness or session host. Each tool that fills
 - **local machine**: the machine I work from, typically my macOS. Named from my side, wherever the agent runs.
 - **remote machine**: every other machine my agents run on, typically a VPS on a Linux distribution. Named from my side, wherever the agent runs.
 - **session**: one agent conversation.
-- **remote session**: a session that runs anywhere but my local machine: on one of my remote machines, or in a managed cloud agent, such as Claude's, Cursor's or ChatGPT's.
+- **remote session**: a session that runs anywhere but my local machine: on one of my remote machines, or in a managed cloud agent, such as Claude's, Grok Build's or ChatGPT's.
 - **maintainer**: the person who owns a repository and decides what it does. On its own the word means the human maintainer, primarily me. A maintainer agent is named as one.
 - **handoff**: a note for a future agent.
 - **handover**: starting a new session and giving it the work, wherever it runs.

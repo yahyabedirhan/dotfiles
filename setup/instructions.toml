@@ -23,7 +23,7 @@ The words you and I share, for any harness or session host. Each tool that fills
 - **remote machine**: every other machine my agents run on, typically a VPS on a Linux distribution. Named from my side, wherever the agent runs.
 - **session**: one agent conversation.
 - **remote session**: a session that runs anywhere but my local machine: on one of my remote machines, or in a managed cloud agent, such as Claude's, Grok Build's or ChatGPT's.
-- **maintainer**: the person who owns a repository and decides what it does. On its own the word means the human maintainer, primarily me. A maintainer agent is named as one.
+- **maintainer**: the person who owns a repository and decides what it does, always a person and never an agent; name an agent by its role, such as the coordinator. "The maintainer", with no repository named, means me, and you refer to me as the maintainer.
 - **handoff**: a note for a future agent.
 - **handover**: starting a new session and giving it the work, wherever it runs.
 - **effort**: a spec, its tickets and one pull request.
@@ -52,7 +52,7 @@ id = "sessions"
 section = "workflow"
 title = "Sessions"
 text = """
-- To continue another session's work, read its pane or transcript. Send it input only when I ask: waking an idle session with an uncached history costs many tokens.
+- To continue another session's work, read its pane or transcript. Send it input only when I ask, or when it is an agent you started or your brief names: those take briefs, reports and messages by name. Waking any other idle session with an uncached history costs many tokens.
 """
 
 [[topic]]

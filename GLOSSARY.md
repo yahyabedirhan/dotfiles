@@ -6,7 +6,7 @@ Each term names one part of an agent setup.
 ## Agent setup
 
 **Harness**:
-The program an agent runs in, such as Claude Code, Cursor, Codex, opencode, Pi or Grok Bot.
+The program an agent runs in, such as Claude Code, Grok Build, Codex, opencode, Pi or Grok Bot.
 
 **Environment**:
 One place a harness runs, such as its CLI, its desktop app or its cloud agents.
@@ -64,7 +64,7 @@ _Avoid_: extension, integration
 
 **MCP server**:
 A server that gives a harness tools over the Model Context Protocol.
-Configured on its own, such as an entry in `~/.cursor/mcp.json`, it is a plugin with only an MCP server; inside a plugin bundle, it is part of that plugin.
+Configured on its own, such as an `[mcp_servers]` entry in `~/.grok/config.toml`, it is a plugin with only an MCP server; inside a plugin bundle, it is part of that plugin.
 
 **Permission row**:
 One rule that allows, asks about or denies a tool call, by meaning, in every harness.

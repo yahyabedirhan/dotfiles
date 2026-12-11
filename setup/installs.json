@@ -69,7 +69,7 @@
       "source": "skill-creator@claude-plugins-official",
       "harnesses": [
         "claude-code",
-        "cursor"
+        "grok-build"
       ]
     },
     {

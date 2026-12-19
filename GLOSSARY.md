@@ -6,7 +6,8 @@ Each term names one part of an agent setup.
 ## Agent setup
 
 **Harness**:
-The program an agent runs in, such as Claude Code, Grok Build, Codex, opencode, Pi or Grok Bot.
+The program an agent runs in, such as Claude Code, Grok Build, Codex, opencode, Pi, Grok Bot or Claude Duet.
+An app that starts another harness's sessions for its user, such as Claude Duet with Claude Code, is a harness of its own: the app, not the user, sets the session up.
 
 **Environment**:
 One place a harness runs, such as its CLI, its desktop app or its cloud agents.
